@@ -1,7 +1,6 @@
 package io.github.veliahmedov.demo_auth_resource_server;
 
 import org.springframework.stereotype.Repository;
-
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
